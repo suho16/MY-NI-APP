@@ -1,0 +1,65 @@
+name: Build & Data
+
+on:
+  push:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 20 * * *"   # 매일 새벽 5시(한국시간) 축제 데이터 갱신
+
+permissions:
+  contents: write
+
+jobs:
+  festivals:
+    if: github.event_name != 'push'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unzip project
+        run: unzip -o -q "$(ls *.zip | head -1)" -d /tmp/proj
+      - name: Fetch festivals
+        env:
+          TOUR_API_KEY: ${{ secrets.TOUR_API_KEY }}
+        run: python3 "$(find /tmp/proj -name fetch_festivals.py | head -1)" data/festivals.json
+      - name: Save
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add data/festivals.json
+          git diff --cached --quiet || (git commit -m "축제 데이터 업데이트" && git push)
+
+  build:
+    if: github.event_name != 'schedule'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unzip project
+        run: |
+          unzip -o -q "$(ls *.zip | head -1)" -d /tmp/proj
+          echo "PROJ=$(dirname "$(find /tmp/proj -name settings.gradle.kts | head -1)")" >> $GITHUB_ENV
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: "8.9"
+      - name: Signing key
+        env:
+          KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
+        run: |
+          if [ -n "$KEYSTORE_BASE64" ]; then
+            echo "$KEYSTORE_BASE64" | tr -d ' \r\n' | base64 -d > /tmp/release.jks
+            echo "RELEASE_KEYSTORE=/tmp/release.jks" >> $GITHUB_ENV
+          fi
+      - name: Build APK
+        env:
+          KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
+          FESTIVAL_URL: https://raw.githubusercontent.com/${{ github.repository }}/${{ github.event.repository.default_branch }}/data/festivals.json
+        run: |
+          cd "$PROJ" && gradle :app:assembleDebug :app:assembleRelease --no-daemon
+          mkdir -p /tmp/out && cp app/build/outputs/apk/release/*.apk app/build/outputs/apk/debug/*.apk /tmp/out/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ThisMonthTrip-apk
+          path: /tmp/out/*.apk
