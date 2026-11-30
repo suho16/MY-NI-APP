@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-30 21:05",
+"updated": "2026-12-01 05:46",
 "source": "한국관광공사 TourAPI",
 "items": [
 {
@@ -8,7 +8,8 @@
 "addr": "서울특별시 중구 정동길 3 (정동)",
 "start": "20221101",
 "end": "20261231",
-"tel": "02-766-7848"
+"tel": "02-766-7848",
+"image": "https://tong.visitkorea.or.kr/cms/resource/01/4060301_image2_1.png"
 },
 {
 "id": "3107059",
@@ -16,7 +17,8 @@
 "addr": "서울특별시 중구 세종대로 40 (남대문로4가)",
 "start": "20260101",
 "end": "20261231",
-"tel": "02-3789-7402"
+"tel": "02-3789-7402",
+"image": "https://tong.visitkorea.or.kr/cms/resource/99/4001599_image2_1.jpg"
 },
 {
 "id": "3473295",
@@ -24,7 +26,8 @@
 "addr": "서울특별시 중구 을지로 281 (을지로7가)",
 "start": "20260101",
 "end": "20261231",
-"tel": "02-2153-0310, 0311 (12:00~13:00 점심시간)"
+"tel": "02-2153-0310, 0311 (12:00~13:00 점심시간)",
+"image": "https://tong.visitkorea.or.kr/cms/resource/09/4046009_image2_1.png"
 },
 {
 "id": "2786391",
@@ -32,7 +35,8 @@
 "addr": "부산광역시 수영구 광안해변로 219 (광안동)",
 "start": "20260101",
 "end": "20261231",
-"tel": "051-610-6518"
+"tel": "051-610-6518",
+"image": "https://tong.visitkorea.or.kr/cms/resource/97/4163097_image2_1.jpg"
 },
 {
 "id": "4060434",
@@ -40,7 +44,8 @@
 "addr": "서울특별시 종로구 인사동5길 10 (인사동)",
 "start": "20260101",
 "end": "20261231",
-"tel": "02-953-0515"
+"tel": "02-953-0515",
+"image": "https://tong.visitkorea.or.kr/cms/resource/35/4060435_image2_1.jpg"
 },
 {
 "id": "2809535",
@@ -48,7 +53,8 @@
 "addr": "서울특별시 종로구 종로 54 (관철동)",
 "start": "20260101",
 "end": "20261231",
-"tel": "행사장 02-319-1220운영사 02-737-6444"
+"tel": "행사장 02-319-1220운영사 02-737-6444",
+"image": "https://tong.visitkorea.or.kr/cms/resource/57/4001657_image2_1.jpg"
 },
 {
 "id": "292961",
@@ -56,7 +62,8 @@
 "addr": "서울특별시 중구 세종대로 99 (정동)",
 "start": "20260101",
 "end": "20261231",
-"tel": "02-6242-7402"
+"tel": "02-6242-7402",
+"image": "https://tong.visitkorea.or.kr/cms/resource/79/4039379_image2_1.jpg"
 },
 {
 "id": "2433596",
@@ -64,7 +71,8 @@
 "addr": "인천광역시 영종구 공항로 272 (운서동)",
 "start": "20260105",
 "end": "20261231",
-"tel": "032-743-0468"
+"tel": "032-743-0468",
+"image": "https://tong.visitkorea.or.kr/cms/resource/76/4029576_image2_1.jpg"
 },
 {
 "id": "4067214",
@@ -72,15 +80,8 @@
 "addr": "전남광주통합특별시 여수시 선어시장길 6 (중앙동)",
 "start": "20260301",
 "end": "20261231",
-"tel": "070-4337-5058"
-},
-{
-"id": "3113265",
-"title": "APAP 작품투어 (안양공공예술프로젝트)",
-"addr": "경기도 안양시 만안구 예술공원로 180 (안양동)",
-"start": "20260310",
-"end": "20261130",
-"tel": "031-687-0548"
+"tel": "070-4337-5058",
+"image": "https://tong.visitkorea.or.kr/cms/resource/13/4067313_image2_1.jpg"
 },
 {
 "id": "3488655",
@@ -88,7 +89,8 @@
 "addr": "전남광주통합특별시 북구 하서로 50 (운암동)",
 "start": "20260312",
 "end": "20261211",
-"tel": "062-412-1197"
+"tel": "062-412-1197",
+"image": "https://tong.visitkorea.or.kr/cms/resource/85/4039885_image2_1.jpg"
 },
 {
 "id": "3488421",
@@ -96,7 +98,8 @@
 "addr": "경기도 파주시 탄현면 헤이리로 16",
 "start": "20260314",
 "end": "20261226",
-"tel": "031-870-9110"
+"tel": "031-870-9110",
+"image": "https://tong.visitkorea.or.kr/cms/resource/22/4140222_image2_1.jpg"
 },
 {
 "id": "4058556",
@@ -104,7 +107,8 @@
 "addr": "경기도 수원시 영통구 도청로 지하36 (이의동)",
 "start": "20260418",
 "end": "20261215",
-"tel": "031-259-4724"
+"tel": "031-259-4724",
+"image": "https://tong.visitkorea.or.kr/cms/resource/21/4058721_image2_1.png"
 },
 {
 "id": "4062805",
@@ -112,7 +116,8 @@
 "addr": "충청북도 괴산군 괴산읍 충민로검승1길 6",
 "start": "20260430",
 "end": "20261206",
-"tel": "043-299-9314"
+"tel": "043-299-9314",
+"image": "https://tong.visitkorea.or.kr/cms/resource/07/4063007_image2_1.jpg"
 },
 {
 "id": "2720203",
@@ -120,7 +125,8 @@
 "addr": "서울특별시 종로구 세종대로 지하172 (세종로)",
 "start": "20260501",
 "end": "20261231",
-"tel": "02-2088-7218"
+"tel": "02-2088-7218",
+"image": "https://tong.visitkorea.or.kr/cms/resource/74/4060474_image2_1.png"
 },
 {
 "id": "2598331",
@@ -128,7 +134,8 @@
 "addr": "서울특별시 중구 을지로 지하12 (을지로1가)",
 "start": "20260506",
 "end": "20261231",
-"tel": "02-2133-2543"
+"tel": "02-2133-2543",
+"image": "https://tong.visitkorea.or.kr/cms/resource/68/4059668_image2_1.jpg"
 },
 {
 "id": "4082595",
@@ -136,7 +143,8 @@
 "addr": "서울특별시 종로구 효자로13길 45 (효자동)",
 "start": "20260604",
 "end": "20261231",
-"tel": "02-723-0300"
+"tel": "02-723-0300",
+"image": "https://tong.visitkorea.or.kr/cms/resource/70/4082670_image2_1.png"
 },
 {
 "id": "1032770",
@@ -144,7 +152,8 @@
 "addr": "부산광역시 해운대구 수영강변대로 120 (우동)",
 "start": "20260628",
 "end": "20261226",
-"tel": "051-626-7002"
+"tel": "051-626-7002",
+"image": "https://tong.visitkorea.or.kr/cms/resource/20/4064420_image2_1.jpg"
 },
 {
 "id": "4098134",
@@ -152,7 +161,8 @@
 "addr": "대전광역시 유성구 온천로 89 (봉명동)",
 "start": "20260814",
 "end": "20261211",
-"tel": "042-383-6855042-672-6857"
+"tel": "042-383-6855042-672-6857",
+"image": "https://tong.visitkorea.or.kr/cms/resource/30/4098430_image2_1.jpg"
 },
 {
 "id": "4127713",
@@ -160,7 +170,8 @@
 "addr": "서울특별시 종로구 동숭길 3 (동숭동)",
 "start": "20261016",
 "end": "20261206",
-"tel": "02-760-4850"
+"tel": "02-760-4850",
+"image": "https://tong.visitkorea.or.kr/cms/resource/18/4127718_image2_1.jpg"
 },
 {
 "id": "2789700",
@@ -168,7 +179,8 @@
 "addr": "경기도 파주시 소리천로 67 (와동동)",
 "start": "20261031",
 "end": "20261231",
-"tel": "031-950-8433"
+"tel": "031-950-8433",
+"image": "https://tong.visitkorea.or.kr/cms/resource/81/3566581_image2_1.jpg"
 },
 {
 "id": "4144229",
@@ -176,7 +188,8 @@
 "addr": "서울특별시 중구 세종대로 119 (태평로1가)",
 "start": "20261107",
 "end": "20270228",
-"tel": "070-7178-5840"
+"tel": "070-7178-5840",
+"image": "https://tong.visitkorea.or.kr/cms/resource/31/4144231_image2_1.jpg"
 },
 {
 "id": "4115275",
@@ -184,7 +197,8 @@
 "addr": "서울특별시 종로구 동숭길 122 (동숭동)",
 "start": "20261114",
 "end": "20261206",
-"tel": "1577-0369"
+"tel": "1577-0369",
+"image": "https://tong.visitkorea.or.kr/cms/resource/01/4115301_image2_1.png"
 },
 {
 "id": "4101384",
@@ -192,7 +206,8 @@
 "addr": "서울특별시 중구 세종대로21길 30 (태평로1가)",
 "start": "20261120",
 "end": "20270328",
-"tel": "02-724-6319"
+"tel": "02-724-6319",
+"image": "https://tong.visitkorea.or.kr/cms/resource/61/4103061_image2_1.jpg"
 },
 {
 "id": "3437916",
@@ -200,7 +215,8 @@
 "addr": "부산광역시 해운대구 수영강변대로 120 (우동)",
 "start": "20261126",
 "end": "20261225",
-"tel": "070-4680-1718"
+"tel": "070-4680-1718",
+"image": "https://tong.visitkorea.or.kr/cms/resource/49/4130849_image2_1.png"
 },
 {
 "id": "3578130",
@@ -208,7 +224,8 @@
 "addr": "울산광역시 남구 대공원로 94 (옥동)",
 "start": "20261127",
 "end": "20261226",
-"tel": "052-271-8701"
+"tel": "052-271-8701",
+"image": "https://tong.visitkorea.or.kr/cms/resource/40/4153340_image2_1.jpg"
 },
 {
 "id": "2048902",
@@ -216,7 +233,8 @@
 "addr": "부산광역시 해운대구 중동 1411-14",
 "start": "20261128",
 "end": "20270110",
-"tel": "051-749-4062"
+"tel": "051-749-4062",
+"image": "https://tong.visitkorea.or.kr/cms/resource/41/4155841_image2_1.jpg"
 },
 {
 "id": "4153641",
@@ -224,7 +242,8 @@
 "addr": "경상북도 칠곡군 왜관읍 중앙로8길 10",
 "start": "20261201",
 "end": "20270110",
-"tel": "054-979-3211"
+"tel": "054-979-3211",
+"image": "https://tong.visitkorea.or.kr/cms/resource/43/4153643_image2_1.jpg"
 },
 {
 "id": "3522322",
@@ -232,7 +251,17 @@
 "addr": "인천광역시 제물포구 월미로 33 (북성동1가)",
 "start": "20261204",
 "end": "20261220",
-"tel": "010-2258-9475"
+"tel": "010-2258-9475",
+"image": "https://tong.visitkorea.or.kr/cms/resource/24/4136124_image2_1.jpg"
+},
+{
+"id": "2828029",
+"title": "제9회 전주가족영화제",
+"addr": "전북특별자치도 전주시 완산구 전주객사3길 74-25 (고사동)",
+"start": "20261204",
+"end": "20261205",
+"tel": "062-253-4045",
+"image": "https://tong.visitkorea.or.kr/cms/resource/79/4180879_image2_1.jpg"
 },
 {
 "id": "4108260",
@@ -240,7 +269,8 @@
 "addr": "서울특별시 마포구 월드컵로 251 (성산동)",
 "start": "20261205",
 "end": "20261205",
-"tel": "02-332-3997"
+"tel": "02-332-3997",
+"image": "https://tong.visitkorea.or.kr/cms/resource/70/4109170_image2_1.jpg"
 },
 {
 "id": "4144190",
@@ -248,7 +278,8 @@
 "addr": "인천광역시 영종구 공항로 271 (운서동)",
 "start": "20261205",
 "end": "20261205",
-"tel": "02-2138-0094"
+"tel": "02-2138-0094",
+"image": "https://tong.visitkorea.or.kr/cms/resource/92/4144192_image2_1.jpg"
 },
 {
 "id": "4088149",
@@ -256,7 +287,8 @@
 "addr": "부산광역시 중구 광복로 72-1 (광복동2가)",
 "start": "20261205",
 "end": "20261205",
-"tel": "051-780-4151"
+"tel": "051-780-4151",
+"image": "https://tong.visitkorea.or.kr/cms/resource/37/4166437_image2_1.jpg"
 },
 {
 "id": "1762432",
@@ -264,7 +296,8 @@
 "addr": "경기도 양평군 곱다니길 55-2",
 "start": "20261205",
 "end": "20270307",
-"tel": "031-775-5205"
+"tel": "031-775-5205",
+"image": "https://tong.visitkorea.or.kr/cms/resource/82/4164382_image2_1.JPG"
 },
 {
 "id": "4095478",
@@ -272,7 +305,8 @@
 "addr": "부산광역시 해운대구 APEC로 55 (우동)",
 "start": "20261206",
 "end": "20261206",
-"tel": "070-4111-5620"
+"tel": "070-4111-5620",
+"image": "https://tong.visitkorea.or.kr/cms/resource/64/4095564_image2_1.png"
 },
 {
 "id": "4178037",
@@ -280,7 +314,8 @@
 "addr": "서울특별시 중구 퇴계로34길 28 (필동2가)",
 "start": "20261207",
 "end": "20261208",
-"tel": "1800-4746"
+"tel": "1800-4746",
+"image": "https://tong.visitkorea.or.kr/cms/resource/40/4178040_image2_1.JPG"
 },
 {
 "id": "2515174",
@@ -288,7 +323,8 @@
 "addr": "서울특별시 중구 을지로 281 (을지로7가)",
 "start": "20261211",
 "end": "20261213",
-"tel": "02-336-1876"
+"tel": "02-336-1876",
+"image": "https://tong.visitkorea.or.kr/cms/resource/18/4165118_image2_1.jpg"
 },
 {
 "id": "3035607",
@@ -296,7 +332,8 @@
 "addr": "서울특별시 종로구 세종대로 지하172 (세종로)",
 "start": "20261211",
 "end": "20270110",
-"tel": "02-3788-8168"
+"tel": "02-3788-8168",
+"image": "https://tong.visitkorea.or.kr/cms/resource/78/4153378_image2_1.png"
 },
 {
 "id": "1139979",
@@ -304,7 +341,8 @@
 "addr": "충청남도 논산시 양촌면 양촌리",
 "start": "20261211",
 "end": "20261213",
-"tel": "041-730-2982, 2952, 2928"
+"tel": "041-730-2982, 2952, 2928",
+"image": "https://tong.visitkorea.or.kr/cms/resource/26/4167626_image2_1.JPG"
 },
 {
 "id": "1095732",
@@ -312,7 +350,8 @@
 "addr": "서울특별시 중구 태평로1가",
 "start": "20261211",
 "end": "20270131",
-"tel": "02-3788-8168"
+"tel": "02-3788-8168",
+"image": "https://tong.visitkorea.or.kr/cms/resource/35/4147235_image2_1.jpg"
 },
 {
 "id": "2785797",
@@ -320,7 +359,17 @@
 "addr": "서울특별시 중구 태평로 1가 1",
 "start": "20261211",
 "end": "20261231",
-"tel": "02-904-1159"
+"tel": "02-904-1159",
+"image": "https://tong.visitkorea.or.kr/cms/resource/70/4152170_image2_1.jpg"
+},
+{
+"id": "3352452",
+"title": "코믹월드 WINTER 2026",
+"addr": "경기도 고양시 일산서구 킨텍스로 217-60 (대화동)",
+"start": "20261212",
+"end": "20261213",
+"tel": "02-6010-9536",
+"image": "https://tong.visitkorea.or.kr/cms/resource/15/4180715_image2_1.jpg"
 },
 {
 "id": "4115260",
@@ -328,7 +377,8 @@
 "addr": "서울특별시 종로구 동숭길 122 (동숭동)",
 "start": "20261216",
 "end": "20261227",
-"tel": "1577-0369"
+"tel": "1577-0369",
+"image": "https://tong.visitkorea.or.kr/cms/resource/61/4115261_image2_1.png"
 },
 {
 "id": "4178087",
@@ -336,7 +386,8 @@
 "addr": "전북특별자치도 익산시 중앙로 12-151 (중앙동2가)",
 "start": "20261218",
 "end": "20261225",
-"tel": "063-853-6783"
+"tel": "063-853-6783",
+"image": "https://tong.visitkorea.or.kr/cms/resource/91/4178091_image2_1.png"
 },
 {
 "id": "3432658",
@@ -344,7 +395,26 @@
 "addr": "전남광주통합특별시 함평군 함평읍 곤재로 27",
 "start": "20261218",
 "end": "20261231",
-"tel": "061-320-2247"
+"tel": "061-320-2247",
+"image": "https://tong.visitkorea.or.kr/cms/resource/51/4159151_image2_1.jpg"
+},
+{
+"id": "4181749",
+"title": "횡성 트윙클 크리스마스가든 축제",
+"addr": "강원특별자치도 횡성군 횡성읍 문예로 75",
+"start": "20261218",
+"end": "20261227",
+"tel": "033-808-8007033-808-8009",
+"image": "https://tong.visitkorea.or.kr/cms/resource/50/4181750_image2_1.jpg"
+},
+{
+"id": "4076709",
+"title": "문구전 2026 겨울",
+"addr": "경기도 고양시 일산서구 킨텍스로 217-59 (대화동)",
+"start": "20261219",
+"end": "20261220",
+"tel": "02-6010-9536",
+"image": "https://tong.visitkorea.or.kr/cms/resource/57/4180757_image2_1.jpg"
 },
 {
 "id": "2802077",
@@ -352,7 +422,8 @@
 "addr": "서울특별시 강남구 테헤란로7길 22 (역삼동)",
 "start": "20261223",
 "end": "20261223",
-"tel": "02-559-3887"
+"tel": "02-559-3887",
+"image": "https://tong.visitkorea.or.kr/cms/resource/16/4176716_image2_1.jpg"
 },
 {
 "id": "2630385",
@@ -360,7 +431,8 @@
 "addr": "서울특별시 중구 명동길 14 (명동2가)",
 "start": "20261223",
 "end": "20270213",
-"tel": "1644-7855"
+"tel": "1644-7855",
+"image": "https://tong.visitkorea.or.kr/cms/resource/66/4113266_image2_1.jpg"
 },
 {
 "id": "2641128",
@@ -368,7 +440,8 @@
 "addr": "대구광역시 수성구 무학로 112 (두산동)",
 "start": "20261224",
 "end": "20270103",
-"tel": "053-668-1504"
+"tel": "053-668-1504",
+"image": "https://tong.visitkorea.or.kr/cms/resource/58/4173758_image2_1.JPG"
 },
 {
 "id": "2933428",
@@ -376,7 +449,8 @@
 "addr": "울산광역시 중구 젊음의거리 15 (성남동)",
 "start": "20261224",
 "end": "20261227",
-"tel": "010-4825-0560"
+"tel": "010-4825-0560",
+"image": "https://tong.visitkorea.or.kr/cms/resource/64/3586264_image2_1.jpg"
 },
 {
 "id": "2802702",
@@ -384,7 +458,17 @@
 "addr": "경기도 포천시 이동면 포화로 259",
 "start": "20261224",
 "end": "20270209",
-"tel": "031-536-9917"
+"tel": "031-536-9917",
+"image": "https://tong.visitkorea.or.kr/cms/resource/21/3580521_image2_1.jpg"
+},
+{
+"id": "141375",
+"title": "간절곶 해맞이",
+"addr": "울산광역시 울주군 서생면 대송리",
+"start": "20261231",
+"end": "20270101",
+"tel": "052-980-2236",
+"image": "https://tong.visitkorea.or.kr/cms/resource/59/4180859_image2_1.jpg"
 },
 {
 "id": "674023",
@@ -392,7 +476,8 @@
 "addr": "강원특별자치도 강릉시 경포로 515 (안현동)",
 "start": "20261231",
 "end": "20270101",
-"tel": "033-640-5130"
+"tel": "033-640-5130",
+"image": "https://tong.visitkorea.or.kr/cms/resource/77/4175077_image2_1.jpg"
 },
 {
 "id": "3049823",
@@ -400,7 +485,8 @@
 "addr": "경기도 양평군 양평읍 양평시장길 11-1",
 "start": "20261231",
 "end": "20261231",
-"tel": "031-770-1072"
+"tel": "031-770-1072",
+"image": "https://tong.visitkorea.or.kr/cms/resource/63/4173763_image2_1.jpg"
 },
 {
 "id": "3420072",
@@ -408,7 +494,8 @@
 "addr": "대전광역시 유성구 대덕대로 480 (도룡동)",
 "start": "20270101",
 "end": "20270101",
-"tel": "042-580-1827"
+"tel": "042-580-1827",
+"image": "https://tong.visitkorea.or.kr/cms/resource/49/4169049_image2_1.jpg"
 },
 {
 "id": "386053",
@@ -416,7 +503,8 @@
 "addr": "강원특별자치도 평창군 진부면 경강로 3562",
 "start": "20270101",
 "end": "20270131",
-"tel": "033-336-4000"
+"tel": "033-336-4000",
+"image": "https://tong.visitkorea.or.kr/cms/resource/81/4002581_image2_1.jpg"
 },
 {
 "id": "507599",
@@ -424,7 +512,8 @@
 "addr": "강원특별자치도 화천군 화천읍 산천어길 137",
 "start": "20270109",
 "end": "20270131",
-"tel": "1688-3005"
+"tel": "1688-3005",
+"image": "https://tong.visitkorea.or.kr/cms/resource/46/4071246_image2_1.jpg"
 },
 {
 "id": "1882134",
@@ -432,7 +521,100 @@
 "addr": "강원특별자치도 철원군 동송읍 장흥리 725",
 "start": "20270116",
 "end": "20270214",
-"tel": "033-455-7072"
+"tel": "033-455-7072",
+"image": "https://tong.visitkorea.or.kr/cms/resource/18/4016918_image2_1.jpg"
+},
+{
+"id": "2531702",
+"title": "겨울공주 군밤축제",
+"addr": "충청남도 공주시 금벽로 368 (신관동)",
+"start": "20270120",
+"end": "20270124",
+"tel": "041-840-8401",
+"image": "https://tong.visitkorea.or.kr/cms/resource/77/4180577_image2_1.jpg"
 }
-]
+],
+"places": {
+"태백산 눈꽃 산행": "https://tong.visitkorea.or.kr/cms/resource/44/4168244_image2_1.jpg",
+"대관령 양떼목장": "https://tong.visitkorea.or.kr/cms/resource/12/3490812_image2_1.jpg",
+"정동진 해돋이": "https://tong.visitkorea.or.kr/cms/resource/82/3534482_image2_1.jpg",
+"덕유산 향적봉 상고대": "https://tong.visitkorea.or.kr/cms/resource/44/3533344_image2_1.jpg",
+"한라산 윗세오름 설경": "https://tong.visitkorea.or.kr/cms/resource/76/2845376_image2_1.jpg",
+"카멜리아힐 동백": "https://tong.visitkorea.or.kr/cms/resource/85/4064285_image2_1.jpg",
+"여수 오동도": "https://tong.visitkorea.or.kr/cms/resource/01/4180801_image2_1.jpg",
+"인제 원대리 자작나무숲": "https://tong.visitkorea.or.kr/cms/resource/32/3475232_image2_1.jpg",
+"남이섬": "https://tong.visitkorea.or.kr/cms/resource/29/2907729_image2_1.jpg",
+"거제 지심도": "https://tong.visitkorea.or.kr/cms/resource/87/3095687_image2_1.jpg",
+"광양 매화마을": "http://tong.visitkorea.or.kr/cms/resource/19/3546319_image2_1.jpg",
+"구례 산수유마을": "https://tong.visitkorea.or.kr/cms/resource/33/4054433_image2_1.jpg",
+"산방산 유채꽃": "https://tong.visitkorea.or.kr/cms/resource/02/2847802_image2_1.jpg",
+"거제 공곶이": "https://tong.visitkorea.or.kr/cms/resource/87/3095687_image2_1.jpg",
+"통영 동피랑 벽화마을": "https://tong.visitkorea.or.kr/cms/resource/46/2576246_image2_1.jpg",
+"진해 여좌천 벚꽃": "https://tong.visitkorea.or.kr/cms/resource/26/4165526_image2_1.jpg",
+"경주 보문호 벚꽃": "",
+"여의도 윤중로": "https://tong.visitkorea.or.kr/cms/resource/19/3558719_image2_1.jpg",
+"하동 십리벚꽃길": "https://tong.visitkorea.or.kr/cms/resource/55/4075655_image2_1.jpg",
+"서산 개심사 청벚꽃": "https://tong.visitkorea.or.kr/cms/resource/33/2842733_image2_1.jpg",
+"고창 청보리밭": "https://tong.visitkorea.or.kr/cms/resource/17/2864717_image2_1.jpg",
+"황매산 철쭉": "https://tong.visitkorea.or.kr/cms/resource/32/3525632_image2_1.jpg",
+"담양 죽녹원": "https://tong.visitkorea.or.kr/cms/resource/14/2847514_image2_1.JPG",
+"보성 대한다원": "https://tong.visitkorea.or.kr/cms/resource/20/4168220_image2_1.jpg",
+"곡성 섬진강기차마을 장미공원": "https://tong.visitkorea.or.kr/cms/resource/63/2901763_image2_1.jpg",
+"종달리 수국길": "https://tong.visitkorea.or.kr/cms/resource/91/4113191_image2_1.jpg",
+"거제 저구항 수국": "https://tong.visitkorea.or.kr/cms/resource/87/3095687_image2_1.jpg",
+"담양 메타세쿼이아길": "https://tong.visitkorea.or.kr/cms/resource/45/4105445_image2_1.jpg",
+"단양 도담삼봉": "https://tong.visitkorea.or.kr/cms/resource/37/1595337_image2_1.jpg",
+"전주 한옥마을": "https://tong.visitkorea.or.kr/cms/resource_photo/67/3516667_image2_1.jpg",
+"양양 서피비치": "https://tong.visitkorea.or.kr/cms/resource/30/4178430_image2_1.jpg",
+"해운대 해수욕장": "https://tong.visitkorea.or.kr/cms/resource/50/2860850_image2_1.jpg",
+"동해 무릉계곡": "https://tong.visitkorea.or.kr/cms/resource/77/3468977_image2_1.jpg",
+"시흥 관곡지 연꽃": "https://tong.visitkorea.or.kr/cms/resource/53/3512453_image2_1.jpg",
+"태안 꽃지해수욕장": "https://tong.visitkorea.or.kr/cms/resource/53/4087153_image2_1.jpg",
+"태백 매봉산 바람의 언덕": "https://tong.visitkorea.or.kr/cms/resource/89/4108389_image2_1.jpg",
+"영월 동강 래프팅": "https://tong.visitkorea.or.kr/cms/resource/20/4180320_image2_1.jpg",
+"경주 동궁과 월지 야경": "https://tong.visitkorea.or.kr/cms/resource_photo/88/3020488_image2_1.JPG",
+"울릉도·독도": "https://tong.visitkorea.or.kr/cms/resource/32/4179932_image2_1.jpg",
+"지리산 뱀사골 계곡": "https://tong.visitkorea.or.kr/cms/resource/93/4127193_image2_1.jpg",
+"봉평 메밀꽃밭": "https://tong.visitkorea.or.kr/cms/resource/31/2854031_image2_1.JPG",
+"고창 선운사 꽃무릇": "https://tong.visitkorea.or.kr/cms/resource/17/2864717_image2_1.jpg",
+"양주 나리공원 천일홍": "https://tong.visitkorea.or.kr/cms/resource/60/3516060_image2_1.jpg",
+"남해 독일마을": "https://tong.visitkorea.or.kr/cms/resource/21/4109721_image2_1.jpg",
+"순천만 국가정원": "https://tong.visitkorea.or.kr/cms/resource/42/3027242_image2_1.jpg",
+"설악산 단풍": "https://tong.visitkorea.or.kr/cms/resource/38/4007638_image2_1.jpg",
+"순천만 갈대밭": "",
+"하늘공원 억새": "https://tong.visitkorea.or.kr/cms/resource_photo/23/4063023_image2_1.jpg",
+"정읍 구절초 테마공원": "https://tong.visitkorea.or.kr/cms/resource/09/4162609_image2_1.JPG",
+"황매산 억새": "https://tong.visitkorea.or.kr/cms/resource/70/4135270_image2_1.jpg",
+"내장산 단풍": "https://tong.visitkorea.or.kr/cms/resource/79/4147579_image2_1.jpg",
+"아산 곡교천 은행나무길": "https://tong.visitkorea.or.kr/cms/resource/69/4043869_image2_1.jpg",
+"홍천 은행나무숲": "https://tong.visitkorea.or.kr/cms/resource/70/3494170_image2_1.jpg",
+"경주 통일전 은행나무길": "https://tong.visitkorea.or.kr/cms/resource/57/4170357_image2_1.jpg",
+"덕수궁 돌담길": "https://tong.visitkorea.or.kr/cms/resource/54/4126554_image2_1.jpg",
+"청계천·광화문 겨울 빛축제": "https://tong.visitkorea.or.kr/cms/resource/70/4152170_image2_1.jpg",
+"보성 차밭 빛축제": "https://tong.visitkorea.or.kr/cms/resource/20/4168220_image2_1.jpg",
+"발왕산 기 스카이워크": "https://tong.visitkorea.or.kr/cms/resource/60/3054660_image2_1.jpg",
+"호미곶 해맞이광장": "https://tong.visitkorea.or.kr/cms/resource/71/4143971_image2_1.jpg",
+"서귀포 감귤 따기 체험": "https://tong.visitkorea.or.kr/cms/resource/24/4072824_image2_1.jpg",
+"진해 군항제·여좌천": "https://tong.visitkorea.or.kr/cms/resource/26/4165526_image2_1.jpg",
+"가파도 청보리": "https://tong.visitkorea.or.kr/cms/resource/86/3549886_image2_1.jpg",
+"남해 다랭이마을": "https://tong.visitkorea.or.kr/cms/resource/21/4109721_image2_1.jpg",
+"지리산 바래봉 철쭉": "https://tong.visitkorea.or.kr/cms/resource/93/4127193_image2_1.jpg",
+"경주 보문관광단지": "https://tong.visitkorea.or.kr/cms/resource/85/3479385_image2_1.jpg",
+"강릉 경포해변": "https://tong.visitkorea.or.kr/cms/resource/11/3022811_image2_1.jpg",
+"제주 협재해변": "https://tong.visitkorea.or.kr/cms/resource/91/2857191_image2_1.jpg",
+"가평 자라섬·용추계곡": "https://tong.visitkorea.or.kr/cms/resource/73/3512773_image2_1.jpg",
+"단양 고수동굴": "https://tong.visitkorea.or.kr/cms/resource/32/4086232_image2_1.jpg",
+"부산 송정해수욕장": "https://tong.visitkorea.or.kr/cms/resource/40/2844740_image2_1.jpg",
+"설악산": "https://tong.visitkorea.or.kr/cms/resource/38/4007638_image2_1.jpg",
+"내장산": "https://tong.visitkorea.or.kr/cms/resource/47/4078447_image2_1.jpg",
+"청송 주왕산·주산지": "https://tong.visitkorea.or.kr/cms/resource/17/4168117_image2_1.jpg",
+"문경새재": "",
+"순천만 습지": "https://tong.visitkorea.or.kr/cms/resource/42/3027242_image2_1.jpg",
+"평창 대관령": "https://tong.visitkorea.or.kr/cms/resource/37/3535037_image2_1.jpg",
+"화천 산천어축제장": "https://tong.visitkorea.or.kr/cms/resource/31/3385931_image2_1.JPG",
+"무주 덕유산리조트": "https://tong.visitkorea.or.kr/cms/resource/52/4179852_image2_1.jpg",
+"한라산 설경": "https://tong.visitkorea.or.kr/cms/resource/76/2845376_image2_1.jpg",
+"정동진": "https://tong.visitkorea.or.kr/cms/resource/82/3534482_image2_1.jpg"
+},
+"placesUpdated": "2026-12-01"
 }
