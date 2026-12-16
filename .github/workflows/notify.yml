@@ -1,0 +1,47 @@
+name: 알림 보내기
+
+on:
+  schedule:
+    - cron: "*/5 * * * *"   # 5분마다: 새 의견 → 개발자, 새 답장 → 보낸 사람
+    - cron: "0 0 * * *"     # 매일 아침 9시(한국시간): 찜 D-3·D-1·당일, 지역 새 행사
+  workflow_dispatch:         # Actions 화면에서 직접 실행 (시험용)
+
+concurrency:
+  group: notify
+  cancel-in-progress: false
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Unzip project
+        run: unzip -o -q "$(ls *.zip | head -1)" -d /tmp/proj
+
+      - name: Prepare
+        env:
+          SA: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+        run: |
+          if [ -z "$SA" ]; then echo "::warning::FIREBASE_SERVICE_ACCOUNT 비밀값이 없어서 건너뜀"; echo "SKIP=1" >> $GITHUB_ENV; exit 0; fi
+          printf '%s' "$SA" > /tmp/fcm-key.json
+          pip install -q google-auth requests
+
+      - name: 의견·답장 알림
+        if: env.SKIP != '1'
+        env:
+          FCM_SERVICE_ACCOUNT: /tmp/fcm-key.json
+        run: python3 "$(find /tmp/proj -name feedback_watch.py | head -1)"
+
+      - name: 찜·새 행사 알림 (아침 9시)
+        if: env.SKIP != '1' && (github.event.schedule == '0 0 * * *' || github.event_name == 'workflow_dispatch')
+        env:
+          FCM_SERVICE_ACCOUNT: /tmp/fcm-key.json
+          STATE_IN_FIRESTORE: "1"
+          FESTIVAL_URL: https://raw.githubusercontent.com/${{ github.repository }}/${{ github.ref_name }}/data/festivals.json
+        run: python3 "$(find /tmp/proj -name send_push.py | head -1)"
+
+      - name: 키 지우기
+        if: always()
+        run: rm -f /tmp/fcm-key.json
